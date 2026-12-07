@@ -43,7 +43,7 @@ export default function RegisterPage() {
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg border border-gray-200 p-8">
         {/* Header */}
         <div className="text-center ">
-          <h1 className="text-3xl font-bold text-gray-900">Create Account</h1>
+          <h1 className="text-3xl font-bold text-gray-900">Create Accounts</h1>
           <p className="text-gray-500 text-sm mt-2">
             Join BlogPlatform and start writing
           </p>
