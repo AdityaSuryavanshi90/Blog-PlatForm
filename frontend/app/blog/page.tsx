@@ -117,7 +117,7 @@ function CreateBlogContent() {
 
         <form className="flex flex-col gap-5" onSubmit={handleSubmit(onSubmit)}>
           <div className="flex flex-col gap-1">
-            <label className="text-sm font-medium text-gray-700">Title</label>
+            <label className="text-sm font-medium text-gray-700">Titles</label>
             <input
               placeholder="Enter blog title..."
               className="border border-gray-300 bg-white rounded-md px-3 py-4 text-sm text-gray-900 outline-none focus:border-cyan-500"
