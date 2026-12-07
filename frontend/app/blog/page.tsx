@@ -19,7 +19,7 @@ export default function CreateBlogPage() {
   return (
     <Suspense
       fallback={
-        <div className="flex items-center justify-center pt-14">Loading...</div>
+        <div className="flex items-center justify-center pt-14">Loading.</div>
       }
     >
       <CreateBlogContent />
