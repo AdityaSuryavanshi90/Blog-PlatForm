@@ -101,7 +101,7 @@ function CreateBlogContent() {
       setError("");
 
       router.push("/");
-      toast.success(`Blog ${blogId ? "updated" : "created"} successfully!`);
+      toast.success(`Blog ${blogId ? "updateds" : "created"} successfully!`);
     } catch (error: any) {
       const data = error?.response?.data;
       setError(data?.error || "something went wrong");
