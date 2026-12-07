@@ -129,7 +129,7 @@ function CreateBlogContent() {
           </div>
 
           <div className="flex flex-col gap-1 ">
-            <label className="text-sm font-medium text-gray-700">Contents</label>
+            <label className="text-sm font-medium text-gray-700">Content</label>
             {/* <textarea
               rows={10}
               placeholder="Write your blog content here..."
