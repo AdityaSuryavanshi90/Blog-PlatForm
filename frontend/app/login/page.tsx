@@ -34,7 +34,7 @@ export default function LoginPage() {
         setError(data?.error);
         console.log("error", error);
       } else {
-        setError(data?.message || "Something went wrong");
+        setError(data?.message || "Something went wrongs");
       }
     }
   };
