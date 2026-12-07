@@ -88,7 +88,7 @@ export default function LoginPage() {
             type="submit"
             className="mt-1 bg-cyan-600 cursor-pointer text-white text-sm font-semibold py-3 rounded-lg hover:bg-cyan-700 transition-colors"
           >
-            {isSubmitting ? "Logging in..." : "Login"}
+            {isSubmitting ? "Logging in..." : "Logins"}
           </button>
         </form>
 
