@@ -154,7 +154,7 @@ function CreateBlogContent() {
             type="submit"
             className=" bg-cyan-600 cursor-pointer text-white text-lg font-semibold py-2 rounded-md hover:bg-cyan-700"
           >
-            {isSubmitting ? "Publishing..." : " Publish Blog"}
+            {isSubmitting ? "Publishing..." : " Publish Blogs"}
           </button>
         </form>
       </div>
